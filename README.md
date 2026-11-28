@@ -195,3 +195,18 @@ Geyser 表单不可用→基岩聊天命令；glowing 不支持→自动关闭�
 - **Q：为什么聊天前缀不走 team 自动附加？** A：见“身份四层”③的说明——采用自设 format 方案，双端表现一致。
 - **Q：延迟10分钟但我想立刻演示？** A：`choose.delay-minutes: 0`（进服即弹），或直接用 `/faction choose`。
 - **Q：卸载会留什么？** A：计分板里两个 `sf_dawn/sf_dusk` 队伍与 factions.db；删掉 jar 后手动执行 `/scoreboard teams remove sf_dawn` / `sf_dusk`（或重载计分板）并删文件即可。
+
+---
+
+## 🌌 星穹旅驿全家桶 / Chaos Survival Project
+
+> 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 出品。探索我们的全部开源项目：
+
+- 🌐 **官方网站**：https://chaossurvivalproject.github.io/
+- ⭐ **GitHub 组织 / 源码与反馈**：https://github.com/ChaosSurvivalProject
+- 📦 **Modrinth 下载（24 项目）**：https://modrinth.com/organization/chaossurvivalproject
+- 📖 **MC百科词条**：https://www.mcmod.cn/
+
+遇到问题或有功能建议？请到本仓库的 [Issues](https://github.com/ChaosSurvivalProject/StarFaction/issues) 反馈 —— 星穹旅驿团队倾力维护。
+
+*星穹旅驿出品 · 开源免费 · 欢迎 Star ⭐*
